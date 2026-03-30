@@ -1,0 +1,142 @@
+{
+  "name": "btk",
+  "version": "1",
+  "items": [
+    {
+      "type": "http",
+      "name": "Creation d'un client",
+      "seq": 2,
+      "request": {
+        "url": "http://localhost:8099/clients",
+        "method": "POST",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "json",
+          "json": "{\n  \"nom\": \"Chohdi\",\n  \"prenom\": \"Test\",\n  \"email\": \"chohdi@test.com\"\n}",
+          "formUrlEncoded": [],
+          "multipartForm": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "auth": {
+          "mode": "bearer",
+          "bearer": {
+            "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NDI5NzQxMCwiZXhwIjoxNzc0MzAxMDEwfQ.IMfRJ32Ax0c8-2VinA-bRGWFnfUV05WADmhClyphBAWLYxZhUXMVvFHqPYuXhQKLwZxG1OCsrVGfYAjI0ipzzw"
+          }
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "creation via wildfly",
+      "seq": 5,
+      "request": {
+        "url": "http://localhost:8081/btk/clients",
+        "method": "POST",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "none",
+          "formUrlEncoded": [],
+          "multipartForm": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "auth": {
+          "mode": "none"
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "get all clients",
+      "seq": 3,
+      "request": {
+        "url": "http://localhost:8099/clients",
+        "method": "GET",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "none",
+          "formUrlEncoded": [],
+          "multipartForm": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "auth": {
+          "mode": "bearer",
+          "bearer": {
+            "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NDI5NzQxMCwiZXhwIjoxNzc0MzAxMDEwfQ.IMfRJ32Ax0c8-2VinA-bRGWFnfUV05WADmhClyphBAWLYxZhUXMVvFHqPYuXhQKLwZxG1OCsrVGfYAjI0ipzzw"
+          }
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "get client par id",
+      "seq": 4,
+      "request": {
+        "url": "http://localhost:8099/clients/1",
+        "method": "GET",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "none",
+          "formUrlEncoded": [],
+          "multipartForm": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "auth": {
+          "mode": "bearer",
+          "bearer": {
+            "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NDI5NzQxMCwiZXhwIjoxNzc0MzAxMDEwfQ.IMfRJ32Ax0c8-2VinA-bRGWFnfUV05WADmhClyphBAWLYxZhUXMVvFHqPYuXhQKLwZxG1OCsrVGfYAjI0ipzzw"
+          }
+        }
+      }
+    },
+    {
+      "type": "http",
+      "name": "token",
+      "seq": 6,
+      "request": {
+        "url": "http://localhost:8099/auth/login",
+        "method": "POST",
+        "headers": [],
+        "params": [],
+        "body": {
+          "mode": "json",
+          "json": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\"\n}",
+          "formUrlEncoded": [],
+          "multipartForm": []
+        },
+        "script": {},
+        "vars": {},
+        "assertions": [],
+        "tests": "",
+        "auth": {
+          "mode": "none"
+        }
+      }
+    }
+  ],
+  "environments": [],
+  "brunoConfig": {
+    "version": "1",
+    "name": "btk",
+    "type": "collection",
+    "ignore": [
+      "node_modules",
+      ".git"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Creation d'un client
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8099/clients
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NDI5NzQxMCwiZXhwIjoxNzc0MzAxMDEwfQ.IMfRJ32Ax0c8-2VinA-bRGWFnfUV05WADmhClyphBAWLYxZhUXMVvFHqPYuXhQKLwZxG1OCsrVGfYAjI0ipzzw
+}
+
+body:json {
+  {
+    "nom": "Chohdi",
+    "prenom": "Test",
+    "email": "chohdi@test.com"
+  }
+}
